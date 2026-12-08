@@ -6,9 +6,9 @@ layout: home
 Associate Professor of Finance  
 Aalborg University Business School
 
-My research is in asset pricing, corporate finance and financial econometrics. Much of my recent work asks how corporate payout policy affects what we can infer from stock prices. I study why the U.S. dividend–price ratio lost its ability to predict dividend growth after World War II and when changes in payout policy can be mistaken for rational bubbles.
+My research focuses on empirical tests of the efficient market hypothesis. I am particularly interested in the joint hypothesis problem. Inferences about market efficiency depend on the model used to measure fundamental value or expected returns.
 
-I also study how errors in estimating factor exposures affect tests of mispricing. In earlier work on the European carbon market, my coauthors and I used futures prices to examine whether rising allowance prices reflected a rational bubble or changing expectations of future scarcity.
+My recent work examines how corporate payout policy affects the identification of rational bubbles and the interpretation of dividend growth predictability. I also study how estimation error in factor betas can generate apparent alpha in arbitrage portfolios. In related work, I use futures prices to test for rational bubbles in the European carbon market.
 
 [Email](mailto:chrweg@business.aau.dk) · [University profile](https://vbn.aau.dk/en/persons/chrweg/) · [ORCID](https://orcid.org/0000-0002-9508-7131) · [GitHub](https://github.com/ChristophWegener0986)
 
