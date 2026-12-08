@@ -32,7 +32,7 @@ With Rainer A. Schuessler, Douglas E. Turatti and [Stefan Voigt](https://www.voi
 
 [EU ETS Market Expectations and Rational Bubbles](https://doi.org/10.1111/jmcb.70068)  
 With Robinson Kruse-Becher and Tony Klein  
-*Journal of Money, Credit and Banking*, 58(S1), 2026
+*Journal of Money, Credit and Banking*, 2026
 
 [U.S. stock prices and the dot.com-bubble: Can dividend policy rescue the efficient market hypothesis?](https://doi.org/10.1016/j.jcorpfin.2021.101892)  
 With Tobias Basse, Tony Klein and Samuel A. Vigne  
