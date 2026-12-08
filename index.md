@@ -11,9 +11,9 @@ layout: home
 
 Much of my research concerns the efficient market hypothesis and the identification of mispricing. I am particularly interested in applications to equity, energy and carbon markets.
 
-My recent work on equity markets examines the role of corporate payout policy in dividend growth predictability and the identification of rational bubbles. I also study the extent to which the returns on arbitrage portfolios reflect residual factor exposures.
+My recent work examines how corporate payout policy affects the predictability of dividend growth and the identification of rational bubbles in equity prices. A related strand of my research asks how much of the apparent alpha in arbitrage portfolios can be attributed to residual factor exposures.
 
-In my work on the EU Emissions Trading System, my coauthors and I use information from the futures market to distinguish rational bubbles in allowance prices from revisions in expectations about future allowance scarcity.
+My work on the EU Emissions Trading System draws on carbon futures prices to test for rational bubbles and to assess the role of changing scarcity expectations in the pricing of emission allowances.
 
 [Email](mailto:chrweg@business.aau.dk) · [University profile](https://vbn.aau.dk/en/persons/chrweg/) · [ORCID](https://orcid.org/0000-0002-9508-7131) · [GitHub](https://github.com/ChristophWegener0986)
 
