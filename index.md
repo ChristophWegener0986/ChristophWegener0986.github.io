@@ -1,14 +1,17 @@
 ---
 layout: home
 ---
-# Christoph Wegener
+<header>
+  <div>
+    <h1>Christoph Wegener</h1>
+    <p>Associate Professor of Finance<br>Aalborg University Business School</p>
+  </div>
+  <img src="/portrait.webp" width="655" height="690" alt="Christoph Wegener">
+</header>
 
-Associate Professor of Finance  
-Aalborg University Business School
+Much of my research concerns the efficient market hypothesis and the identification of mispricing. In recent work, I study how corporate payout policy affects dividend growth predictability and the measurement of rational stock price bubbles. I also examine how residual factor exposure can give rise to apparent alpha in arbitrage portfolios.
 
-My research focuses on empirical tests of the efficient market hypothesis. I am particularly interested in the joint hypothesis problem. Inferences about market efficiency depend on the model used to measure fundamental value or expected returns.
-
-My recent work examines how corporate payout policy affects the identification of rational bubbles and the interpretation of dividend growth predictability. I also study how estimation error in factor betas can generate apparent alpha in arbitrage portfolios. In related work, I use futures prices to test for rational bubbles in the European carbon market.
+I have a particular interest in carbon markets. My work on the EU Emissions Trading System uses futures prices to study market expectations about the scarcity of emission allowances and to test for rational bubbles.
 
 [Email](mailto:chrweg@business.aau.dk) · [University profile](https://vbn.aau.dk/en/persons/chrweg/) · [ORCID](https://orcid.org/0000-0002-9508-7131) · [GitHub](https://github.com/ChristophWegener0986)
 
@@ -21,7 +24,7 @@ December 2026
 With Stefano Maiani · December 2026
 
 Betting on Alpha, Earning Beta  
-With Rainer A. Schuessler, Douglas E. Turatti and Stefan Voigt · December 2026
+With Rainer A. Schuessler, Douglas E. Turatti and [Stefan Voigt](https://www.voigtstefan.me/) · December 2026
 
 ## Selected publications
 
