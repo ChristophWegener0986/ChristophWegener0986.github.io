@@ -6,20 +6,28 @@ layout: home
 Associate Professor of Finance  
 Aalborg University Business School
 
-I study how firms distribute earnings and what asset prices tell us about future cash flows. My research also covers carbon markets and financial econometrics.
+My research is in asset pricing, corporate finance and financial econometrics. Much of my recent work asks how corporate payout policy affects what we can infer from stock prices. I study why the U.S. dividend–price ratio lost its ability to predict dividend growth after World War II and when changes in payout policy can be mistaken for rational bubbles.
+
+I also study how errors in estimating factor exposures affect tests of mispricing. In earlier work on the European carbon market, my coauthors and I used futures prices to examine whether rising allowance prices reflected a rational bubble or changing expectations of future scarcity.
 
 [Email](mailto:chrweg@business.aau.dk) · [University profile](https://vbn.aau.dk/en/persons/chrweg/) · [ORCID](https://orcid.org/0000-0002-9508-7131) · [GitHub](https://github.com/ChristophWegener0986)
 
-## Working paper
+## Working papers
+
+Can Dividend Smoothing Hide Cash-Flow Information?  
+December 2026
 
 [When Fundamentals Masquerade as Bubbles: Payout Policy and Clean-Surplus Valuation](https://doi.org/10.2139/ssrn.7311538)  
-With Stefano Maiani · SSRN, 2026
+With Stefano Maiani · December 2026
+
+Betting on Alpha, Earning Beta  
+With Rainer A. Schuessler, Douglas E. Turatti and Stefan Voigt · December 2026
 
 ## Selected publications
 
 [EU ETS Market Expectations and Rational Bubbles](https://doi.org/10.1111/jmcb.70068)  
 With Robinson Kruse-Becher and Tony Klein  
-*Journal of Money, Credit and Banking*
+*Journal of Money, Credit and Banking*, 58(S1), 2026
 
 [U.S. stock prices and the dot.com-bubble: Can dividend policy rescue the efficient market hypothesis?](https://doi.org/10.1016/j.jcorpfin.2021.101892)  
 With Tobias Basse, Tony Klein and Samuel A. Vigne  
