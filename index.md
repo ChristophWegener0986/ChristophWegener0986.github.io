@@ -52,10 +52,6 @@ With Philipp Sibbertsen and Tobias Basse
 
 [More publications at Aalborg University](https://vbn.aau.dk/en/persons/chrweg/publications/)
 
-## Teaching
-
-At Aalborg University Business School, I teach courses in international finance, corporate finance and quantitative methods in finance.
-
 ## Contact
 
 [chrweg@business.aau.dk](mailto:chrweg@business.aau.dk)  
