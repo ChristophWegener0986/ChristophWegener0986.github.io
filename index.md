@@ -31,11 +31,11 @@ With Rainer A. Schuessler, Douglas E. Turatti and [Stefan Voigt](https://www.voi
 ## Selected publications
 
 [EU ETS Market Expectations and Rational Bubbles](https://doi.org/10.1111/jmcb.70068)  
-With Robinson Kruse-Becher and Tony Klein  
+With Robinson Kruse-Becher and [Tony Klein](https://www.tonyklein.de/)  
 *Journal of Money, Credit and Banking*, 2026
 
 [U.S. stock prices and the dot.com-bubble: Can dividend policy rescue the efficient market hypothesis?](https://doi.org/10.1016/j.jcorpfin.2021.101892)  
-With Tobias Basse, Tony Klein and Samuel A. Vigne  
+With Tobias Basse, [Tony Klein](https://www.tonyklein.de/) and Samuel A. Vigne  
 *Journal of Corporate Finance*, 2021
 
 [Time-varying persistence in real oil prices and its determinant](https://doi.org/10.1016/j.eneco.2019.02.020)  
