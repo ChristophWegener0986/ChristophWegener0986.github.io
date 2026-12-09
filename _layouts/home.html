@@ -23,8 +23,28 @@ header img{width:100%;height:auto;display:block;border-radius:4px}
 header p{margin:0}
 header h1{font-size:clamp(1.7rem,6.6vw,3.8rem)}
 @media(max-width:35rem){header{align-items:start}header h1{margin-bottom:.55rem}header h1+p{font-size:.89rem;line-height:1.45}}
+p:has(+details){margin-bottom:.4rem}
+details{margin:0 0 1.8rem}
+summary{display:list-item;width:fit-content;cursor:pointer;color:#155886;background:#fff;border:1px solid #b8cbd8;border-radius:4px;padding:.28rem .65rem;font:500 .85rem/1.5 system-ui,sans-serif}
+summary:hover,details[open] summary{background:#edf4f8;border-color:#789bb2}
+summary:focus-visible{outline:2px solid #155886;outline-offset:3px}
+.abstract{margin:.8rem 0 0;padding-left:1rem;border-left:2px solid #cfd7dc;font:1.04rem/1.65 Georgia,serif;color:#283947}
+.abstract small{display:block;color:#526476;font:.8rem/1.6 system-ui,sans-serif;margin-bottom:.3rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media print{body{padding:0;font-size:11pt}p{break-inside:avoid}h2{break-after:avoid}}
 </style>
 </head>
-<body><main>{{ content }}</main></body>
+<body><main>{{ content }}</main>
+<script>
+for (const link of document.querySelectorAll('a[href]')) {
+  if (!['https:', 'http:'].includes(link.protocol) || link.origin === location.origin) continue;
+  link.target = '_blank';
+  link.relList.add('noopener', 'noreferrer');
+  const hint = document.createElement('span');
+  hint.className = 'sr-only';
+  hint.textContent = ' (opens in a new tab)';
+  link.append(hint);
+}
+</script>
+</body>
 </html>
