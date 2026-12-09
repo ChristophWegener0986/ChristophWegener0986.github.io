@@ -4,7 +4,7 @@ layout: home
 <header>
   <div>
     <h1>Christoph Wegener</h1>
-    <p>Associate Professor of Finance<br>Aalborg University Business School</p>
+    <p>Associate Professor of Finance<br>Aalborg University Business School<br>Research Fellow, <a href="https://danishfinanceinstitute.dk/research-fellows/current-research-fellows/">Danish Finance Institute</a></p>
   </div>
   <img src="/portrait.webp" width="655" height="690" alt="Christoph Wegener">
 </header>
