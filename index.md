@@ -19,11 +19,11 @@ My work on the EU Emissions Trading System draws on carbon futures prices to tes
 
 ## Working papers
 
-[Can Dividend Smoothing Hide Cash-Flow Information?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7804342)  
+[Does Dividend Smoothing Hide Cash-Flow Information?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7804342)  
 December 2026
 
 <details>
-<summary>Abstract<span class="sr-only"> for Can Dividend Smoothing Hide Cash-Flow Information?</span></summary>
+<summary>Abstract<span class="sr-only"> for Does Dividend Smoothing Hide Cash-Flow Information?</span></summary>
 <div class="abstract">Why did the U.S. dividend-price ratio cease to predict dividend growth after World War II? A prominent explanation is increased dividend smoothing. I show that the Modigliani–Miller budget constraint limits the extent to which smoothing can conceal cash-flow information. Empirically, the decline in predictability preceded the principal change in payout policy by four decades. Dividends continued to adjust too rapidly for smoothing to explain the disappearance of predictability. The evidence instead points to a decline in the cash-flow information contained in stock prices.</div>
 </details>
 
