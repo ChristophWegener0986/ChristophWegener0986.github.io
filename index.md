@@ -40,7 +40,7 @@ With Rainer A. Schuessler, Douglas E. Turatti and [Stefan Voigt](https://www.voi
 
 <details>
 <summary>Abstract<span class="sr-only"> for Betting on Alpha, Earning Beta</span></summary>
-<div class="abstract">Arbitrage portfolios hedge with the estimated betas that produce their alphas. The estimation error leaves a factor exposure in the arbitrage portfolio: factor leakage. Under the null of no mispricing, the arbitrage portfolio earns the return of this exposure, the leak, so a mean-return test overstates mispricing in any cross-section. In calibrated simulations a nominal 5% test rejects the true null in 97.5% of samples. Betas from a separate, earlier period remove the leading term of the leak; in U.S. data, the separate hedge removes 20% to 37% of a leading portfolio’s apparent mispricing.</div>
+<div class="abstract">Abstract unavailable.</div>
 </details>
 
 ## Selected publications
