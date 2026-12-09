@@ -19,12 +19,12 @@ My work on the EU Emissions Trading System draws on carbon futures prices to tes
 
 ## Working papers
 
-Can Dividend Smoothing Hide Cash-Flow Information?  
+[Can Dividend Smoothing Hide Cash-Flow Information?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7804342)  
 December 2026
 
 <details>
 <summary>Abstract<span class="sr-only"> for Can Dividend Smoothing Hide Cash-Flow Information?</span></summary>
-<div class="abstract">The U.S. dividend-price ratio predicted dividend growth before World War II and stopped doing so afterwards. A prominent explanation is that increased dividend smoothing concealed cash-flow information. The estimated break in predictability precedes the principal change in gross payout policy by four decades, and in the intervening years payouts adjusted to earnings about as fast as before the war. A corporate budget constraint limits how long smoothing can conceal cash-flow information, because retained income raises future payouts. Explaining the disappearance requires much slower adjustment than estimated. Direct estimates indicate that the cash-flow content of the valuation ratio fell.</div>
+<div class="abstract">Why did the U.S. dividend-price ratio cease to predict dividend growth after World War II? A prominent explanation is increased dividend smoothing. I show that the Modigliani–Miller budget constraint limits the extent to which smoothing can conceal cash-flow information. Empirically, the decline in predictability preceded the principal change in payout policy by four decades. Dividends continued to adjust too rapidly for smoothing to explain the disappearance of predictability. The evidence instead points to a decline in the cash-flow information contained in stock prices.</div>
 </details>
 
 [When Fundamentals Masquerade as Bubbles: Payout Policy and Clean-Surplus Valuation](https://doi.org/10.2139/ssrn.7311538)  
