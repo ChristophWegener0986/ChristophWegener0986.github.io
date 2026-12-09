@@ -40,7 +40,7 @@ With Rainer A. Schuessler, Douglas E. Turatti and [Stefan Voigt](https://www.voi
 
 <details>
 <summary>Abstract<span class="sr-only"> for Betting on Alpha, Earning Beta</span></summary>
-<div class="abstract">In arbitrage portfolios whose alpha signal and hedge share betas from demeaned returns, estimation error enters twice, and its square leaves a factor-momentum position. Without mispricing, the portfolio’s expected return, the leak, is exactly that of this position. It is positive with unpredictable, symmetric factor returns and a premium, and for characteristic-based portfolios mean-return tests over-reject however large the cross-section. In U.S.-calibrated simulations, 5% tests reject the true null in 97.5% of samples. Hedging with betas from an earlier window reduces the leak. In a leading U.S. portfolio, it lowers mean and volatility alike, and the estimated-factor alpha stays significant.</div>
+<div class="abstract">tba</div>
 </details>
 
 ## Selected publications
