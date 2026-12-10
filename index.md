@@ -24,7 +24,7 @@ December 2026
 
 <details>
 <summary>Abstract<span class="sr-only"> for Does Dividend Smoothing Hide Cash-Flow Information?</span></summary>
-<div class="abstract">Why did the U.S. dividend-price ratio cease to predict dividend growth after World War II? A prominent explanation is increased dividend smoothing. I show that the Miller–Modigliani budget constraint limits the extent to which smoothing can conceal cash-flow information. Empirically, the decline in predictability preceded the principal change in payout policy by four decades. Dividends continued to adjust too rapidly for smoothing to explain the disappearance of predictability. The evidence instead points to a decline in the cash-flow information contained in the dividend-price ratio.</div>
+<div class="abstract">Does dividend smoothing explain the disappearance of dividend-growth predictability? Combining Lintner’s adjustment model with the Miller–Modigliani budget constraint, I separate the speed of payout adjustment from the information weight of the payout-price ratio. I study U.S. gross and net payout through 2025, using dividends as a common proxy before 1972. Gross payout predictability weakens after 1942. The estimated weight rises again after 1983. Explaining the initial decline by delay alone requires much slower adjustment than the gross payout estimates imply. The evidence favors a lower information weight rather than slower payout adjustment.</div>
 </details>
 
 [When Fundamentals Masquerade as Bubbles: Payout Policy and Clean-Surplus Valuation](https://doi.org/10.2139/ssrn.7311538)  
