@@ -32,7 +32,7 @@ With Stefano Maiani · December 2026
 
 <details>
 <summary>Abstract<span class="sr-only"> for When Fundamentals Masquerade as Bubbles: Payout Policy and Clean-Surplus Valuation</span></summary>
-<div class="abstract">Measuring a stock-price bubble requires a measure of fundamentals. We show that the dividend-based terminal component differs from its book-equity counterpart by a price-free payout term. Under a condition on the long-run behavior of book equity relative to fundamental value, the latter identifies the log-linear bubble regardless of payout policy. For the S&amp;P 500, switching to book equity lowers the estimated bubble’s share of dividend-price variation from 62 to 40 percent. The book-to-dividend ratio predicts dividend growth three to five years ahead, where the dividend-based model has little forecasting power. These findings suggest that persistent payout adjustments can masquerade as bubbles.</div>
+<div class="abstract">Measuring a stock price bubble requires measuring fundamental value. The dividend-based terminal component differs from its book-equity counterpart by a price-free payout term. Under a restriction on long-run book equity relative to fundamental value, book equity identifies the log-linear bubble regardless of payout policy. Dividend-based identification additionally requires the payout term to vanish. For the S&amp;P 500, switching to book equity reduces the estimated bubble share of dividend-price variation from 62 to 40 percent. The book-to-dividend ratio predicts dividend growth three to five years ahead, where the dividend model has little forecasting power. Persistent payout adjustments can masquerade as bubbles.</div>
 </details>
 
 Betting on Alpha, Earning Beta  
